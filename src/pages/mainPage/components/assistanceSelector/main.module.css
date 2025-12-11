@@ -1,0 +1,45 @@
+.container {
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.iconWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 60px;
+  height: 60px;
+  border-radius: 10px;
+  border: 2px solid #E5E7EB;
+  margin-right: 16px;
+  background-color: white;
+}
+
+.active .iconWrapper {
+  border-color: white;
+  background-color: #8B5E83;
+}
+
+.label {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 1.2;
+  color: #9CA3AF;
+}
+
+.active .label {
+  color: #000;
+}
+
+.methodContainer {
+  border: 1px solid #c5c7ca;
+  border-radius: 20px;
+  padding: 20px;
+}
